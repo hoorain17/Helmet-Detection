@@ -37,6 +37,5 @@ For those who would like to extend the project, we would recommend adding the fo
 2. Seat Belt Detection
 3. A web interface to identify the traffic rule violatores and manage the system
 
-## Note and Disclaimer
-* This project was done as part of our Bachelor's Thesis in 2019 and is not actively maintained.
+
 
