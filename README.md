@@ -1,8 +1,5 @@
 # Helmet Detection using YOLOv3
 
-## Motivation & Credits
-The project was inspired from [Dr. C. Krishna Mohnan](https://www.iith.ac.in/~ckm/)'s M2Smart Project at IIT H. The code was forked from an earlier version of [yolov3](https://github.com/ultralytics/yolov3) maintained by [Glenn Jocher](https://github.com/glenn-jocher). Link to the original paper [[here](https://arxiv.org/abs/1804.02767)].
-
 ## Prerequisites
 Knowledge in one or more of the following will be helpful.
 1. Deep Learning
@@ -42,3 +39,4 @@ For those who would like to extend the project, we would recommend adding the fo
 
 ## Note and Disclaimer
 * This project was done as part of our Bachelor's Thesis in 2019 and is not actively maintained.
+
